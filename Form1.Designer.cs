@@ -83,9 +83,9 @@ namespace CHERNYAK_OLGA_PR07_GIT
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(175, 86);
+            this.pictureBox1.Location = new System.Drawing.Point(65, 47);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(473, 198);
+            this.pictureBox1.Size = new System.Drawing.Size(542, 198);
             this.pictureBox1.TabIndex = 5;
             this.pictureBox1.TabStop = false;
             // 
