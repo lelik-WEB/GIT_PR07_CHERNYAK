@@ -62,6 +62,7 @@ namespace CHERNYAK_OLGA_PR07_GIT
             this.button1.TabIndex = 2;
             this.button1.Text = "Авторизация";
             this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // label1
             // 

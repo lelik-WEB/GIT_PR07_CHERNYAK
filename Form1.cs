@@ -16,5 +16,12 @@ namespace CHERNYAK_OLGA_PR07_GIT
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Form1 adminForm = new Form1();
+            adminForm.Show();
+            this.Hide();
+        }
     }
 }
